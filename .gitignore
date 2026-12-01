@@ -1,0 +1,9 @@
+# Working files that are not part of the published site
+assets/source/
+assets/generated/
+assets/logo-src/
+preview/
+
+# OS / editor noise
+Thumbs.db
+.DS_Store
